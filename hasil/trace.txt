@@ -1,0 +1,10 @@
+
+== varian B: bayar INV-0412-B Rp150.000 (data contoh), gangguan F1 ==
+[ 0.00s] POST /v1/payments  Idempotency-Key=a4e80232-4491-4545-9d2f-f36dd0d7b721  -> TIMEOUT
+[ 0.35s] POST /v1/payments  Idempotency-Key=ba9a9e2c-59fe-4591-98a9-64442525b7c3  -> 201
+tool melapor: CONFIRMED | baris di buku besar: 2
+
+== varian D: bayar INV-0412-D Rp150.000 (data contoh), gangguan F1 ==
+[ 1.36s] POST /v1/payments  Idempotency-Key=pay:INV-0412-D  -> TIMEOUT
+[ 1.77s] POST /v1/payments  Idempotency-Key=pay:INV-0412-D  -> 201
+tool melapor: CONFIRMED | baris di buku besar: 1
